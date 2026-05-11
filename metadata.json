@@ -1,0 +1,6 @@
+{
+  "name": "ElderGuard AI - Abuse Monitoring System",
+  "description": "AI-powered real-time video surveillance system designed to detect and alert against elderly abuse in care homes using computer vision and motion analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
